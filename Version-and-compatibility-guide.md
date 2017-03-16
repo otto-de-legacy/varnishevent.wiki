@@ -10,7 +10,7 @@ varnishevent version numbering is similar to, but not exactly the same as the Va
 | 4.1.0 - 4.1.2           | 4.1.2                               |  4.1.2                                  | varnish-4.1.0-4.1.2              |
 | 4.1.3, 4.1.4             | 4.1.3                              |  4.1.3                                  | varnish-4.1.3-4.1.4              |
 | 5.0.0                        | 5.0.0                              | 5.0.0                                   | varnish-5.0.0                        |
-| 5.1.0                        | 5.1.0                              | 5.1.0                                   | varnish-5.1.0                        |
+| 5.1.0 - 5.1.1                        | 5.1.0                              | 5.1.0                                   | varnish-5.1.0                        |
 | trunk                       | trunk                            | none                                  | master                                   |
 
 The code in the current varnishevent master branch is compatible with Varnish trunk versions built from the master branch since Varnish version 5.1.
